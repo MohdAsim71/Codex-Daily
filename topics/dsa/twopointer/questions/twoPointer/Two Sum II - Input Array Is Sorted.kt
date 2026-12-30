@@ -1,4 +1,4 @@
-package dsa.twopointer.questions
+package dsa.twopointer.questions.twoPointer
 
 /*
  * LeetCode 167: Two Sum II - Input Array Is Sorted

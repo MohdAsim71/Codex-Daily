@@ -1,4 +1,4 @@
-package dsa.twopointer.questions
+package dsa.twopointer.questions.twoPointer
 
 //360. 3Sum Smaller
 //

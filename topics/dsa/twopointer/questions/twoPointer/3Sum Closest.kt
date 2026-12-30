@@ -1,4 +1,6 @@
-package dsa.twopointer.questions
+package dsa.twopointer.questions.twoPointer
+
+import kotlin.math.abs
 
 //You are given an integer array nums of length n and an integer target.
 //
@@ -45,8 +47,8 @@ class ThreeSumClosestSolution {
 
                 val sum = nums[i] + nums[left] + nums[right]
 
-                if (kotlin.math.abs(sum - target) <
-                    kotlin.math.abs(closestSum - target)
+                if (abs(sum - target) <
+                    abs(closestSum - target)
                 ) {
                     closestSum = sum
                 }

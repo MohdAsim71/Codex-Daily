@@ -1,4 +1,4 @@
-package dsa.twopointer.questions
+package dsa.twopointer.questions.twoPointer
 
 //3Sum: Find All Unique Triplets with Zero Sum
 //Arrays

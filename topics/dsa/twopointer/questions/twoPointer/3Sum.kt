@@ -1,4 +1,4 @@
-package dsa.twopointer.questions
+package dsa.twopointer.questions.twoPointer
 
 //15. 3Sum
 //Medium

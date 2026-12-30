@@ -1,4 +1,4 @@
-package dsa.twopointer.questions
+package dsa.twopointer.questions.twoPointer
 
 //You are looking for Two Sum with Unique Pairs — where duplicate numbers should not produce duplicate pairs.
 //

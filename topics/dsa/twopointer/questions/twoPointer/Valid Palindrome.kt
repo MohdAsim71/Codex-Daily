@@ -1,4 +1,4 @@
-package dsa.twopointer.questions
+package dsa.twopointer.questions.twoPointer
 
 // 125. Valid Palindrome
 // Difficulty: Easy
